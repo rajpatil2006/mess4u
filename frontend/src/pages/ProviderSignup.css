@@ -1,0 +1,136 @@
+.provider-signup-page {
+  min-height: 100vh;
+  background: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  padding: 2rem 3rem 4rem;
+}
+
+.provider-signup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #d42608;
+}
+
+.header-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 0.75rem 1.6rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.btn-primary {
+  background: #d42608;
+  color: #fff;
+  box-shadow: 0 10px 20px rgba(212, 38, 8, 0.2);
+}
+
+.btn-primary:hover {
+  background: #b81f06;
+}
+
+.btn-secondary {
+  background: #fff;
+  color: #d42608;
+  border: 1px solid #d42608;
+}
+
+.btn-secondary:hover {
+  background: #fff4f1;
+}
+
+.provider-form-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.form-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2c2c2c;
+  text-align: center;
+  margin: 0 0 0.5rem 0;
+}
+
+.provider-form {
+  width: min(480px, 90%);
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #dcdfe4;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input:focus {
+  border-color: #d42608;
+  box-shadow: 0 0 0 3px rgba(212, 38, 8, 0.15);
+}
+
+.input-error {
+  border-color: #d42608;
+  box-shadow: 0 0 0 3px rgba(212, 38, 8, 0.12);
+}
+
+.error-text {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #d42608;
+}
+
+.submit-btn {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .provider-signup-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .header-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .provider-form {
+    width: 100%;
+  }
+}
+
